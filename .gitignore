@@ -1,0 +1,13 @@
+﻿node_modules/
+dist/
+*.local
+*.tsbuildinfo
+*.log
+.DS_Store
+desktop.ini
+.env
+.env.*
+!.env.example
+.openai/
+pr10-github/
+pr10-code.zip
