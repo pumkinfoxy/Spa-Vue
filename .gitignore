@@ -7,7 +7,3 @@ dist/
 desktop.ini
 .env
 .env.*
-!.env.example
-.openai/
-pr10-github/
-pr10-code.zip
